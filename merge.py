@@ -19,4 +19,4 @@ file4['date'] = pd.to_datetime(file4['date'], utc=True)
 merged_data3 = pd.merge(merged_data2, file4, on='date', how='inner')
 
 #Save merged data to file
-merged_data3.to_csv('merged_data3.csv', index=False)
+merged_data3.to_csv('master_data.csv', index=False)
