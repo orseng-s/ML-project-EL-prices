@@ -55,8 +55,8 @@ The 2022 energy crisis is retained in the final dataset. Excluding 2022 was expl
 | File | Purpose |
 |---|---|
 | `exploratory_analysis.py` | Descriptive statistics and exploratory visualisations |
-| `train_test_split.py` | Model training, baselines, evaluation and prediction plots |
-| `script.py` | Fetches electricity prices and reservoir statistics; prepares physical-flow data |
+| `train_models.py` | Model training, baselines, evaluation and prediction plots |
+| `fetch_market_data.py` | Fetches electricity prices and reservoir statistics; prepares physical-flow data |
 | `met_data.py` | Retrieves and aggregates weather observations |
 | `merge.py` | Combines intermediate datasets |
 | `test_met.py` | Queries weather-station metadata |
@@ -89,7 +89,7 @@ Place the prepared `master_data.csv` in the repository root. If it is not distri
 
 ```bash
 python exploratory_analysis.py
-python train_test_split.py
+python train_models.py
 ```
 
 These scripts print descriptive statistics or model evaluation metrics and display plots. No API credentials or live data requests are needed when using the prepared dataset.
