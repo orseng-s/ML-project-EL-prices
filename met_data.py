@@ -1,10 +1,12 @@
 import requests
 import pandas as pd
-
+import os
+from dotenv import load_dotenv
 # Importing metrological data from https://frost.met.no
+load_dotenv()
 
-client_id = 'f3f6a255-e9aa-4446-9708-8794c2083b98'
-client_secret = '27436c26-7a8d-4457-9246-a240974e1472'
+client_id = os.environ['FROST_CLIENT_ID']
+client_secret = os.environ['FROST_CLIENT_SECRET']
 
 # Setting up the parameters
 stations = [
