@@ -66,7 +66,7 @@ while current_start < end_date:
 
         for measurement in observation['observations']:
 
-            data.append({
+            all_data.append({
                 'station': source,
                 'date': reference_time,
                 'element': measurement['elementId'],
