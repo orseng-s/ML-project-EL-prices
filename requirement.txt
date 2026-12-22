@@ -1,0 +1,10 @@
+# Python 3.12 recommended.
+# Versions used to reproduce the model results during review:
+numpy==2.3.5
+pandas==2.2.3
+matplotlib==3.10.8
+scikit-learn==1.8.0
+
+# Data collection and local API credential configuration:
+requests>=2.32,<3
+python-dotenv>=1,<2
